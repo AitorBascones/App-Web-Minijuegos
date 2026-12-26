@@ -1,0 +1,29 @@
+Necesito que me ayudes a programar una aplicación web de una competición de minijuegos con streamlit. La competición constará de 3 minijuegos conformados cada uno por varias rondas. Antes de cada ronda los jugadores verán cual va a ser la temática de cada ronda y tendrán que decidir si quieren que la puntuación que obtengan en la ronda se multiplique por 2.
+
+La aplicación tendrá dos pantallas, una para el administrador permitiendo que este maneje cuando se acaba el tiempo para contestar a cada ronda, mostrar clasificación etc.. y otra para los jugadores donde se desarrollan los minijuegos.
+
+Para almacenar todos los datos de jugadores, rondas, puntuaciones etc.. quiero utilizar una base de datos SQL (SQLite o postgre) para que en años posteriores pueda realizar otra aplicación y así tener un histórico al igual que contemplar clasificaciones globales.
+
+A continuación te voy a describir como van a ser cada uno de los minijuegos y su sistema de puntuación.
+
+1º Juego "Ordena como puedas"
+Cada jugador tendrá que establecer un orden del 1 al 4 entre 4 opciones. (Ejemplo, con la temática actores los jugadores tendrán que ordenar la edad de 4 actores) El sistema de puntuación será el siguiente:
+
+Si aciertas el orden de los 4--> 10 puntos
+Si aciertas el orden de los 2--> 5 puntos
+Si aciertas el orden de los 1--> -5 puntos
+Si no aciertas ninguno 0
+
+2º Juego "Que prefieres"
+Se mostrarán dos opciones a elegir, los jugadores que seleccionen la opción más votada por los participantes se llevará 10 puntos y los que seleccionen la opción menos votada -10 puntos.
+
+3º "Quien se acerca más"
+
+Se lanzará una pregunta absurda como cuál es el record de latas de cerveza bebidas por una persona en un día. Cada respuesta se ordenará según la cercanía al valor real y la puntuación que obtendrá cada jugador seguirá la siguiente fórmula:
+
+Puntuación = 10 - (20·(p-1))/(n-1) siendo p la posición en la que ha quedada la respuesta del jugador y n el número de jugadores que están participando
+
+
+
+
+Tengo 2 chats uno con use.ai y otro con CLAUDE

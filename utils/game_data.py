@@ -14,42 +14,56 @@ GAME_TEMPLATES = [
     # ─────────────────────────────────────────────────────────────────────────
     # JUEGO 1: Ordenar
     # ─────────────────────────────────────────────────────────────────────────
-    {
+
+{
         "title": "🔢 Ordena como puedas",
         "rounds": [
             {
-                "topic": "Presentadores de televisión",
-                "question": "Ordena estos presentadores de MENOR a MAYOR edad",
-                "options": ["Pablo Motos", "Jordi Hurtado", "Karlos Arguiñano", "Jorge Javier Vázquez"],
-                "correct_answer": '["Jorge Javier Vázquez", "Pablo Motos", "Jordi Hurtado", "Karlos Arguiñano"]'
+                "topic": "Personajes made in Spain",
+                "question": "Ordena a estas leyendas de MENOR a MAYOR edad",
+                "options": ["Belén Esteban", "Leticia Sabater", "Kiko Rivera", "Falete"],
+                "correct_answer": '["Kiko Rivera", "Falete", "Belén Esteban", "Leticia Sabater"]'
             },
+            
             {
-                "topic": "Influencers",
-                "question": "Ordena estos influencers de MAYOR a MENOR número de seguidores en Instagram",
-                "options": ["Clers", "Javi Hoyos", "Peldanyos", "Erra"],
-                "correct_answer": '["Peldanyos", "Javi Hoyos", "Clers", "Erra"]'
+                "topic": "Bebebidas",
+                "question": "Ordena estas bebidas de MENOS a MÁS graduación",
+                "options": ["Jägermeister", "Licor 43", "Vodka Absolut", "Baileys"],
+                "correct_answer": '["Baileys", "Licor 43", "Jägermeister", "Vodka Absolut"]'
             },
+            
             {
-                "topic": "Inventos",
-                "question": "Ordena estos inventos del MÁS ANTIGUO al MÁS RECIENTE",
-                "options": ["Café Instantáneo", "Tostadora", "Velcro", "Cubo de Rubik"],
-                "correct_answer": '["Tostadora", "Café Instantáneo", "Velcro", "Cubo de Rubik"]'
+                "topic": "Eurovisión",
+                "question": "Ordena de MEJOR a PEOR puesto en Eurovisión",
+                "options": ["Rodolfo Chikilicuatre", "Melody", "Chanel", "Blanca Paloma"],
+                "correct_answer": '["Chanel", "Rodolfo Chikilicuatre", "Blanca Paloma", "Melody"]'
             },
+            
             {
-                "topic": "Canciones",
-                "question": "Ordena estas canciones de MÁS a MENOS visitas en Youtube",
-                "options": ["She don't give a fo", "La Macarena", "Quédate", "Gasolina"],
-                "correct_answer": '["She don\'t give a fo", "La Macarena", "Quédate", "Gasolina"]'
+                "topic": "Nuestra infancia",
+                "question": "Ordena del MÁS ANTIGUO al MÁS RECIENTE",
+                "options": ["Tuenti", "Tamagotchi", "WhatsApp", "PlayStation 2"],
+                "correct_answer": '["Tamagotchi", "PlayStation 2", "Tuenti", "WhatsApp"]'
             },
+            
             {
-                "topic": "Series Españolas",
-                "question": "Ordena estas series de MÁS a MENOS episodios",
-                "options": ["AQNHQV", "LQSA", "Aída", "Los Hombres de Paco"],
-                "correct_answer": '["Aída", "LQSA", "Los Hombres de Paco", "AQNHQV"]'
+                "topic": "Cantantes",
+                "question": "Ordena a estos artistas de MENOR a MAYOR edad",
+                "options": ["C. Tangana", "Bad Gyal", "Omar Montes", "Lola Índigo"],
+                "correct_answer": '["Bad Gyal", "Lola Índigo", "C. Tangana", "Omar Montes"]'
             },
-
-        ],
+            
+            
+            {
+                "topic": "Random",
+                "question": "Ordena de MENOR a MAYOR cantidad",
+                "options": ["Huesos de un adulto", "Teclas de un piano", "Países en la ONU", "Elementos de la tabla periodica"],
+                "correct_answer": '[ "Teclas de un piano","Elementos de la tabla periodica" ,"Países en la ONU", "Huesos de un adulto"]'
+            },
+        ]
     },
+       
+  
 
     # ─────────────────────────────────────────────────────────────────────────
     # JUEGO 2: ¿Qué prefieres?
@@ -57,69 +71,63 @@ GAME_TEMPLATES = [
     {
         "title": "🤔 ¿Qué prefieres?",
         "rounds": [
-            {
-                "topic": "Gastronomía",
-                "question": "¿Qué prefieres?",
-                "options": [
-                    "Beberte un cubata cada vez que te despiertas (siestas incluidas)",
-                    "Elegir un desayuno, un almuerzo y una cena de por vida"
-                ],
-                "correct_answer": None
-            },
-            {
-                "topic": "Moda",
-                "question": "¿Qué prefieres?",
-                "options": [
-                    "Ir siempre con una mancha",
-                    "Que toda tu ropa sea de un solo color"
-                ],
-                "correct_answer": None
-            },
-            {
-                "topic": "Comunicación",
-                "question": "¿Qué prefieres?",
-                "options": [
-                    "Solo utilizar texto para comunicarte (ni audios, ni emojis, ni stickers...)",
-                    "Cada vez que quieras hablar con alguien tienes que cambiarle el nombre en tus contactos"
-                ],
-                "correct_answer": None
-            },
-            {
-                "topic": "Sexo",
-                "question": "¿Qué prefieres?",
-                "options": [
-                    "Solo poder participar en orgías de 10 o más personas",
-                    "Cada año no poder repetir con ninguna persona"
-                ],
-                "correct_answer": None
-            },
-            {
-                "topic": "Familia",
-                "question": "¿Qué prefieres?",
-                "options": [
-                    "Quedarte en casa de tus padres hasta los 60",
-                    "No saber nada de nadie de tu familia por 1 año"
-                ],
-                "correct_answer": None
-            },
-            {
-                "topic": "Incomodidades",
-                "question": "¿Qué prefieres?",
-                "options": [
-                    "Sentir siempre un pelo en la boca",
-                    "Sentir siempre una piedra en el zapato"
-                ],
-                "correct_answer": None
-            },
-            {
-                "topic": "Random",
+            
+             {"topic": "Tecnología",
+             "question": "¿Qué prefieres?",
+             "options": [
+                 "Vivir siempre con un 5% de batería",
+                 "Tener internet solo cuando estás de pie a la pata coja"
+             ],
+             "correct_answer": None},
+            
+   {"topic": "Cine",
+             "question": "¿Qué prefieres?",
+             "options": [
+                 "Que te hagan spoiler de todo lo que empieces",
+                 "No poder ver nunca el último capítulo de ninguna serie"
+             ],
+             "correct_answer": None},
+            
+            {"topic": "Compartir es vivir",
+             "question": "¿Qué prefieres?",
+             "options": [
+                 "Un compañero que nunca limpia",
+                 "Un compañero que todos los dias lleva gente al piso"
+             ],
+             "correct_answer": None},
+            
+                  {"topic": "Comida",
+             "question": "¿Qué prefieres?",
+             "options": [
+                 "Quemarte la lengua con el primer bocado de todas las comidas",
+                 "Solo poder comer comida fría"
+             ],
+             "correct_answer": None},
+            
+            {"topic": "¡Que Vergüenza!",
+             "question": "¿Qué prefieres?",
+             "options": [
+                 "Que se te rompa el pantalón en mitad de una boda",
+                 "Ir a una fiesta disfrazado y que nadie más lo esté"
+             ],
+             "correct_answer": None},
+            
+            {"topic": "Fiesta",
+             "question": "¿Qué prefieres?",
+             "options": [
+                 "Irte siempre a casa a las 12",
+                 "Irte siempre media hora después de que todos se vayan"
+             ],
+             "correct_answer": None},
+            
+            
+            {   "topic": "Random",
                 "question": "¿Qué prefieres?",
                 "options": [
                     "Pelearte con 100 caballos del tamaño de un pato",
                     "Pelearte con un pato del tamaño de un caballo"
                 ],
-                "correct_answer": None
-            },
+                "correct_answer": None},
 
         ],
     },
@@ -130,48 +138,33 @@ GAME_TEMPLATES = [
     {
         "title": "🎯 ¿Quién se acerca más?",
         "rounds": [
-            {
-                "topic": "Qué tío más cansino",
-                "question": "¿Cuánto es el mayor tiempo que se ha pasado una persona hablando ininterrumpidamente? (Horas)",
+            
+    {"topic": "Espacio Exterior",
+     "question": "¿Cuántas personas han pisado la Luna?",
+     "options": [], "correct_answer": "12"},
+            
+    {"topic": "Techo del mundo",
+     "question": "¿Cuánto mide el Everest? (Metros)",
+     "options": [], "correct_answer": "8848"},
+            
+    {"topic": "Sol y playa",
+     "question": "¿Cuántas provincias de España tienen costa?",
+     "options": [], "correct_answer": "22"},
+            
+    {"topic": "Haz tu apuesta",
+     "question": "¿Cuánto suman todos los números de una ruleta?",
+     "options": [], "correct_answer": "666"},
+            
+    {"topic": "Gran pantalla",
+     "question": "¿En qué año se estrenó la película Titanic?",
+     "options": [], "correct_answer": "1997"},
+            
+            {   "topic": "Religión",
+                "question": "¿Que porcentaje de los españoles son católicos?",
                 "options": [],
-                "correct_answer": "124"
-            },
-            {
-                "topic": "Duelo de miradas",
-                "question": "¿Cuál es el récord de tiempo sin pestañear? (Minutos)",
-                "options": [],
-                "correct_answer": "57"
-            },
-            {
-                "topic": "Qué barbaridad",
-                "question": "¿Cuál es el máximo peso que ha levantado una persona solo con la barba? (Kg)",
-                "options": [],
-                "correct_answer": "68.3"
-            },
-            {
-                "topic": "Hipo tengo y a mi amor se lo recomiendo",
-                "question": "¿Cuánto duró el hipo más largo del mundo? (Días)",
-                "options": [],
-                "correct_answer": "24820"
-            },
-            {
-                "topic": "Por cojones que entramos",
-                "question": "¿Cuál es el nº máximo de personas que se han metido dentro de un Smart?",
-                "options": [],
-                "correct_answer": "20"
-            },
-            {
-                "topic": "Maestro liendre",
-                "question": "¿Cuál es el récord de persona con más carreras universitarias?",
-                "options": [],
-                "correct_answer": "13"
-            },
-            {
-                "topic": "Sorpresa",
-                "question": "¿Cuál es el récord de tener récords mundiales?",
-                "options": [],
-                "correct_answer": "551"
-            },
+                "correct_answer": "56"},
+            
+           
 
         ],
     }
