@@ -2,6 +2,19 @@
 
 Una aplicación web de competición de minijuegos multijugador construida con Streamlit.
 
+## Pantalla compartida
+
+Abre la dirección de red de Streamlit con `?view=screen` en el ordenador.
+Los QR de la sala apuntan a `?view=play` y `?view=admin`. El administrador
+debe identificarse en su móvil. Si la pantalla se abre en localhost, define
+`MINIGAMES_URL` con la URL de la aplicación accesible para los móviles.
+
+El resultado permanece en pantalla hasta abrir otra apuesta o pulsar
+«Finalizar Juego». Para usar una base separada, define `MINIGAMES_DB` con
+la ruta a un archivo nuevo como `partida.db` antes de iniciar Streamlit.
+Usa «Cargar juegos de ejemplo» en el panel para cargar las preguntas en
+esa base vacía. Esta acción borra las partidas que haya en la base seleccionada.
+
 ## 📋 Descripción
 
 Plataforma de competición con **3 minijuegos** jugados en rondas, con sistema de apuesta doble y clasificaciones históricas.

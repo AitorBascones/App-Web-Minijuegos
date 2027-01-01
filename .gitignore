@@ -15,3 +15,5 @@ __pycache__/
 *.swo
 *.tmp
 *.egg
+.venv/
+partida.db*

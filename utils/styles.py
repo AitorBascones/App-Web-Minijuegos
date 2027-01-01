@@ -20,33 +20,29 @@ h1, h2, h3, h4, .stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
 .block-container { padding: 1.5rem 1rem !important; max-width: 900px; }
  
 /* ── 3. INPUTS Y TEXTAREAS ─────────────────────── */
-div[data-baseweb="input"], div[data-baseweb="base-input"], .stTextInput>div {
-    background-color: rgba(255, 255, 255, 0.1) !important;
-    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+[data-baseweb="input"], [data-baseweb="base-input"], [data-baseweb="textarea"],
+.stApp input, .stApp textarea {
+    background: #10152d !important;
+    color: white !important;
+    -webkit-text-fill-color: white !important;
+    caret-color: #72ffda;
+    color-scheme: dark;
+    font-size: 1.15rem !important;
+}
+[data-baseweb="input"], [data-baseweb="textarea"] {
+    border: 2px solid #aeb9ee !important;
     border-radius: 12px !important;
-    color: #FFFFFF !important;
 }
- 
-input, textarea, [data-testid="stWidgetInput-TextInput"] {
-    color: #FFFFFF !important;
-    -webkit-text-fill-color: #FFFFFF !important;
-    background-color: transparent !important;
-    font-family: 'Nunito', sans-serif !important;
-    font-size: 1.1rem !important;
+[data-baseweb="input"]:focus-within, [data-baseweb="textarea"]:focus-within {
+    border-color: #72ffda !important;
+    box-shadow: 0 0 0 3px #72ffda40;
 }
- 
-input:focus, textarea:focus {
-    color: #FFFFFF !important;
-    -webkit-text-fill-color: #FFFFFF !important;
-    outline: none !important;
-    border-color: #FF6B6B !important;
+.stApp input::placeholder, .stApp textarea::placeholder {
+    color: #b6bed6 !important;
+    -webkit-text-fill-color: #b6bed6 !important;
+    opacity: 1;
 }
- 
-::placeholder, [data-testid="stWidgetInput-TextInput"]::placeholder {
-    color: rgba(255, 255, 255, 0.4) !important;
-    -webkit-text-fill-color: rgba(255, 255, 255, 0.4) !important;
-}
- 
+
 /* ── 4. Widgets (Selectbox, Tabs, Expanders) ───────────── */
 .stSelectbox div[data-baseweb="select"] {
     background-color: rgba(255, 255, 255, 0.1) !important;

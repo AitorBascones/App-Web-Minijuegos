@@ -18,19 +18,14 @@ def run_app():
     init_db()
     st.markdown(GLOBAL_CSS, unsafe_allow_html=True)
 
-    # ── Route decision ─────────────────────────────────────────────────────────────
-    # URL param ?view=admin  → admin panel
-    # URL param ?view=play   → player panel (default)
-
-    # Router basado en session_state (fiable)
     if "view" not in st.session_state:
-        st.session_state["view"] = "home"
-    #st.session_state["view"] = "home"
+        st.session_state.view = st.query_params.get("view", "home")
+    view = st.session_state.view
 
-    view = st.session_state["view"]
-    #view="admin"
-
-    if view == "admin":
+    if view == "screen":
+        from screen import render_screen
+        render_screen()
+    elif view == "admin":
         if not st.session_state.get("admin_auth"):
             st.markdown("# 🔐 Acceso Administrador")
             pwd = st.text_input("Contraseña", type="password")
@@ -55,6 +50,10 @@ def run_app():
         st.markdown("### Bienvenido a la plataforma de competición")
 
         st.markdown("---")
+
+        if st.button("📺 Pantalla principal", use_container_width=True):
+            st.session_state.view = "screen"
+            st.rerun()
 
         col1, col2 = st.columns(2)
         with col1:

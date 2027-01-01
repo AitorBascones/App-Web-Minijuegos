@@ -75,7 +75,7 @@ def score_game2(round_id: int, game_id: int):
         final = base * 2 if double_bet else base
         save_score(ans["player_id"], round_id, game_id, final)
 
-    winner = max(vote_count, key=vote_count.get)
+    winner = None if is_tie else max(vote_count, key=vote_count.get)
     set_round_correct_answer(round_id, winner)
 
     return get_round_scores(round_id)

@@ -5,7 +5,7 @@ import datetime
 from utils.game_data import GAME_TEMPLATES
 
 
-DB_PATH = os.path.join(os.path.dirname(__file__), "minigames.db")
+DB_PATH = os.getenv("MINIGAMES_DB") or os.path.join(os.path.dirname(__file__), "minigames.db")
 
 
 def get_connection():
@@ -205,28 +205,17 @@ def get_all_rounds(game_id):
 
 
 def get_active_round_for_player(game_id: int):
-    """
-    Devuelve la ronda visible para el jugador.
-    Si hay alguna ronda en progreso (announcing/betting/active), devuelve la de menor
-    round_number (primera sin completar). Si todas están en results, devuelve la más reciente.
-    """
+    """Conservar el resultado hasta que el administrador abra otra apuesta."""
     conn = get_connection()
-    # Primera ronda aún en juego (más baja = la que hay que jugar ahora)
     row = conn.execute("""
         SELECT * FROM rounds
-        WHERE game_id = ? AND status IN ('announcing', 'betting', 'active')
-        ORDER BY round_number ASC
+        WHERE game_id = ? AND status IN ('announcing', 'betting', 'active', 'results')
+        ORDER BY CASE status WHEN 'active' THEN 0 WHEN 'betting' THEN 1
+                             WHEN 'results' THEN 2 ELSE 3 END,
+                 CASE WHEN status = 'results' THEN started_at END DESC,
+                 CASE WHEN status = 'results' THEN -round_number ELSE round_number END
         LIMIT 1
     """, (game_id,)).fetchone()
-
-    if not row:
-        # Todas completadas: mostrar la ronda de resultados más reciente
-        row = conn.execute("""
-            SELECT * FROM rounds
-            WHERE game_id = ? AND status = 'results'
-            ORDER BY round_number DESC
-            LIMIT 1
-        """, (game_id,)).fetchone()
 
     conn.close()
     if not row:

@@ -191,11 +191,6 @@ def _render_round_simple_control(rnd, all_rounds):
                 _calculate_scores_internal(rnd)
                 update_round_status(rnd["round_id"], "results")
                 
-                #Si es la ultima ronda se cierra el jeugo
-                last_round = get_last_round_number(rnd["game_id"])
-                if rnd["round_number"] == last_round:
-                    update_game_status(rnd["game_id"], "finished")
-
                 st.rerun()
 
 
